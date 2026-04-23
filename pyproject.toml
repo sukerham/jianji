@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jianji"
+version = "0.1.0"
+description = "离线视频转写、按段落剪辑与合并导出（Windows / PySide6）"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.5.0",
+]
+
+[project.optional-dependencies]
+asr = [
+    "faster-whisper>=1.0.0",
+]
+
+[project.scripts]
+jianji = "jianji.app:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["jianji*"]

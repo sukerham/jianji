@@ -1,0 +1,4 @@
+PySide6>=6.5.0
+
+# 离线语音转写（可选）: pip install faster-whisper
+# faster-whisper>=1.0.0
